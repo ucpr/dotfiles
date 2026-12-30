@@ -47,7 +47,7 @@
       };
       controlcenter = {
         BatteryShowPercentage = true;
-        Sound = true;
+        Sound = false;
       };
       menuExtraClock = {
         Show24Hour = true;
@@ -91,6 +91,13 @@
         ];
       };
       CustomUserPreferences = {
+        "com.apple.controlcenter" = {
+          "NSStatusItem Visible WiFi" = false;
+        };
+        # Use the same ByHost domain as nix-darwin's controlcenter options.
+        "~${user}/Library/Preferences/ByHost/com.apple.controlcenter" = {
+          WiFi = 24; # Hide the Wi-Fi icon in the menu bar.
+        };
         "com.apple.symbolichotkeys".AppleSymbolicHotKeys = {
           "60" = {
             enabled = true;

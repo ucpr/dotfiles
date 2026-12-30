@@ -32,6 +32,8 @@ in
   xdg.configFile."borders".source = link "borders";
   # ~/.config/ghostty/config.ghostty
   xdg.configFile."ghostty/config.ghostty".source = link "ghostty/config.ghostty";
+  # ~/.config/rex/init.lua
+  xdg.configFile."rex/init.lua".source = link "rex/init.lua";
   # ~/.config/herdr/config.toml
   xdg.configFile."herdr/config.toml".source = link "herdr/config.toml";
   # ~/.config/claude
